@@ -5,21 +5,21 @@
 class Gonzo < Formula
   desc "Gonzo! The Go based TUI log analysis tool"
   homepage "https://github.com/control-theory/gonzo"
-  version "0.4.3"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/control-theory/gonzo/releases/download/v0.4.3/gonzo-0.4.3-darwin-amd64.tar.gz"
-      sha256 "73ee7fba16ce5b2a916868f4560f5773ea16a12becca5c0c2785ec16698bd762"
+      url "https://github.com/control-theory/gonzo/releases/download/v0.5.0/gonzo-0.5.0-darwin-amd64.tar.gz"
+      sha256 "33cd69863801f677bf00379263670a80688d39d3a06edff96f31f9c1a6616690"
 
       define_method(:install) do
         bin.install "gonzo"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/control-theory/gonzo/releases/download/v0.4.3/gonzo-0.4.3-darwin-arm64.tar.gz"
-      sha256 "e935abde0ed0367f8cf4a87d1a77d20ab2998fed59098b4a2facf9b420c57572"
+      url "https://github.com/control-theory/gonzo/releases/download/v0.5.0/gonzo-0.5.0-darwin-arm64.tar.gz"
+      sha256 "ed196ab0738a2d5e74e4dcb5635ca6ca24e1282c0be25243e28262ad128a981c"
 
       define_method(:install) do
         bin.install "gonzo"
@@ -29,15 +29,15 @@ class Gonzo < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/control-theory/gonzo/releases/download/v0.4.3/gonzo-0.4.3-linux-amd64.tar.gz"
-      sha256 "c4d7db82117a57d35e033fd03d509d0b64802c7d321936aab9948cc1c8c28ab3"
+      url "https://github.com/control-theory/gonzo/releases/download/v0.5.0/gonzo-0.5.0-linux-amd64.tar.gz"
+      sha256 "3513047fd6826ba394fb9872ffdc16540a1d7fa3324ea1db46aa34928b7e6819"
       define_method(:install) do
         bin.install "gonzo"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/control-theory/gonzo/releases/download/v0.4.3/gonzo-0.4.3-linux-arm64.tar.gz"
-      sha256 "b191a21ab72461e9e8d8b4be5617705b413dbae553fb7858a2bdc124e3a340d3"
+      url "https://github.com/control-theory/gonzo/releases/download/v0.5.0/gonzo-0.5.0-linux-arm64.tar.gz"
+      sha256 "245215303487eb4e924ca4f8655596e2f79d2a0f8a7421ff799dfcb0a38e21dc"
       define_method(:install) do
         bin.install "gonzo"
       end
